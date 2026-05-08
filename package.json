@@ -1,0 +1,14 @@
+{
+  "name": "routes-autotask",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "alena orlova",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
